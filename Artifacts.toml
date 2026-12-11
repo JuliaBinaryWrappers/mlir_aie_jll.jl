@@ -1,10 +1,10 @@
 [[mlir_aie]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "ebd06d0f2d40cbd5cb648bfe2d322ae1b0be72aa"
+git-tree-sha1 = "1266fd4e4a2e412a1b00a403b4b64ca27d5a1557"
 libc = "glibc"
 os = "linux"
 
     [[mlir_aie.download]]
-    sha256 = "70e1c5e7c99f5e5b39e1c696bc25085630b7efa4de0f869c3e364549180c2cce"
-    url = "https://github.com/JuliaBinaryWrappers/mlir_aie_jll.jl/releases/download/mlir_aie-v1.3.5+0/mlir_aie.v1.3.5.x86_64-linux-gnu-cxx11.tar.gz"
+    sha256 = "de13c5f67f6a3d17c8284839f03d03721cb4c26568a266c9058595f8e32f4a14"
+    url = "https://github.com/JuliaBinaryWrappers/mlir_aie_jll.jl/releases/download/mlir_aie-v1.5.0+0/mlir_aie.v1.5.0.x86_64-linux-gnu-cxx11.tar.gz"
